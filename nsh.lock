@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "toolbox-native",
+      "version": "0.1.0",
+      "path": "ext/toolbox-native",
+      "module": "toolbox-native"
+    }
+  ]
+}

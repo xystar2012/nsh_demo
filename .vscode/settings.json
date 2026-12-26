@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.env.windows": {
+    "Path": "C:\\Users\\jack\\.cargo\\bin;C:\\Users\\jack\\AppData\\Local\\nsh\\bin\\nsh\\bin;${env:Path}"
+  }
+}
